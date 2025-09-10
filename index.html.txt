@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Olajide Temitope Abegunde - Portfolio</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #f9f9f9;
+            color: #333;
+        }
+        header {
+            background: #004aad;
+            color: white;
+            text-align: center;
+            padding: 50px 20px;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+        }
+        header p {
+            font-size: 1.2rem;
+            margin-top: 10px;
+        }
+        section {
+            padding: 40px 20px;
+            max-width: 900px;
+            margin: auto;
+        }
+        h2 {
+            color: #004aad;
+            margin-bottom: 10px;
+        }
+        .skills ul {
+            list-style: none;
+            padding: 0;
+        }
+        .skills li {
+            background: #e6f0ff;
+            margin: 5px 0;
+            padding: 10px;
+            border-left: 5px solid #004aad;
+        }
+        footer {
+            background: #004aad;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+        .contact a {
+            color: #004aad;
+            text-decoration: none;
+        }
+        .projects li {
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Olajide Temitope Abegunde</h1>
+        <p>Data Analytics Enthusiast | Turning Data Into Decisions</p>
+    </header>
+
+    <section>
+        <h2>About Me</h2>
+        <p>I am a passionate Data Analytics professional in training, with a strong interest in transforming raw data into meaningful insights that support better decision-making. Currently developing skills in SQL, Excel, Python, and Power BI, with the goal of working on impactful projects that solve real-world business problems.</p>
+    </section>
+
+    <section class="skills">
+        <h2>Core Skills</h2>
+        <ul>
+            <li>Data Cleaning & Preparation (Excel, Python, SQL)</li>
+            <li>Data Visualization (Power BI, Tableau)</li>
+            <li>Statistical Analysis & Insights Reporting</li>
+            <li>Problem Solving & Critical Thinking</li>
+            <li>Communication & Team Collaboration</li>
+        </ul>
+    </section>
+
+    <section class="projects">
+        <h2>Projects</h2>
+        <ul>
+            <li><strong>Sales Performance Dashboard</strong> – Created a dynamic dashboard in Power BI to track KPIs and trends.</li>
+            <li><strong>Customer Churn Analysis</strong> – Analyzed customer data using Python and SQL to identify retention strategies.</li>
+        </ul>
+    </section>
+
+    <section class="contact">
+        <h2>Contact Me</h2>
+        <p>📧 Email: <a href="mailto:your.email@example.com">your.email@example.com</a></p>
+        <p>🔗 LinkedIn: <a href="https://www.linkedin.com/in/yourusername" target="_blank">linkedin.com/in/yourusername</a></p>
+        <p>📍 Location: Port Harcourt, Nigeria</p>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Olajide Temitope Abegunde | All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>
